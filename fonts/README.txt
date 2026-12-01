@@ -1,0 +1,1 @@
+Recursos ficticios de teste.
